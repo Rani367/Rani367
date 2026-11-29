@@ -21,7 +21,6 @@ Editor and compiler internals, with a focus on performance and correctness.
 | **Zed** | [Add upsell banners for integrated extensions](https://github.com/zed-industries/zed/pull/43872) | Tells users searching for Basedpyright, Ruff, or Ty that they're built in | Rust |
 | **Rust** | [Fix escaping bound regions in nested `for<...>` binders](https://github.com/rust-lang/rust/pull/159232) | rustc printed invalid types like `for<'a> fn(for<'a> fn(&'a ()))` in E0308 notes | Rust |
 | **Next.js** | [Support `noUncheckedSideEffectImports` for CSS imports](https://github.com/vercel/next.js/pull/88199) | Adds missing module declarations for `.css`, `.sass`, and `.scss` | TS |
-
 ## Projects
 
 My top projects. There's more on my [repositories](https://github.com/Rani367?tab=repositories) page.
@@ -29,5 +28,6 @@ My top projects. There's more on my [repositories](https://github.com/Rani367?ta
 | Project | Description | Stack |
 | :--- | :--- | :---: |
 | [**Hativon**](https://hativon.vercel.app) | My school's newspaper website | Next.js |
+| [**The Bureau Of Lucky Numbers**](https://toastymango.itch.io/the-bureau-of-lucky-numbers) | Puzzle game made for the [Official 2026 Unity Game Jam](https://itch.io/jam/official-unity-game-jam-2026), placed #28 of 893 | Unity |
 | [**Satellite LoRa driver**](https://github.com/herzliya-space-laboratory/e22-lora-arduino) | Arduino driver for E22 LoRa radios on a satellite comms card | C++ |
 | [**affected**](https://github.com/Rani367/affected) | Finds which monorepo packages a Git change affects | Rust |
