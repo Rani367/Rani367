@@ -1,7 +1,7 @@
 <h1 align="center">Rani</h1>
 
 <p align="center">
-  Rust, Next.js, and TypeScript developer
+  Rust, Next.js, and game developer
 </p>
 
 <p align="center">
